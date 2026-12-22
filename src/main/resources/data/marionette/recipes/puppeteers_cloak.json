@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TPT",
+    "WTW",
+    "WWW"
+  ],
+  "key": {
+    "P": {
+      "item": "marionette:brass_ingot"
+    },
+    "T": {
+      "item": "marionette:scarlet_thread"
+    },
+    "W": {
+      "item": "minecraft:red_wool"
+    }
+  },
+  "result": {
+    "item": "marionette:puppeteers_cloak",
+    "count": 1
+  }
+}

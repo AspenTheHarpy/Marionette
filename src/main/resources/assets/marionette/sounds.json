@@ -1,0 +1,41 @@
+{
+  "needlepoint.lunge": {
+    "sounds": ["marionette:needlepoint/lunge"]
+  },
+  "needlepoint.pierce": {
+    "sounds": ["marionette:needlepoint/pierce"]
+  },
+  "needlepoint.tension": {
+    "sounds": ["marionette:needlepoint/tension"]
+  },
+  "needlepoint.snap": {
+    "sounds": ["marionette:needlepoint/snap"]
+  },
+  "threadweaver.windup": {
+    "sounds": ["marionette:threadweaver/windup"]
+  },
+  "threadweaver.spin": {
+    "sounds": ["marionette:threadweaver/spin"]
+  },
+  "threadweaver.impact": {
+    "sounds": ["marionette:threadweaver/impact"]
+  },
+  "gaster_mask_equip": {
+    "sounds": ["marionette:gaster_mask_equip"]
+  },
+  "ability_ready": {
+    "sounds": ["marionette:ability_ready"]
+  },
+  "curtain_call.block": {
+    "sounds": ["marionette:curtain_call/block"]
+  },
+  "curtain_call.grand_entrance_dash": {
+    "sounds": ["marionette:curtain_call/grand_entrance_dash"]
+  },
+  "curtain_call.grand_entrance_hit": {
+    "sounds": ["marionette:curtain_call/grand_entrance_hit"]
+  },
+  "curtain_call.strings_attached_loop": {
+    "sounds": ["marionette:curtain_call/strings_attached_loop"]
+  }
+}

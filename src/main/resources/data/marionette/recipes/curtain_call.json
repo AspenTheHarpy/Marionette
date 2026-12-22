@@ -1,0 +1,27 @@
+
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "XDX",
+    " X ",
+    "PT "
+  ],
+  "key": {
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "P": {
+      "item": "marionette:brass_ingot"
+    },
+    "T": {
+      "item": "marionette:scarlet_thread"
+    },
+    "X": {
+      "item": "marionette:scarlet_steel_ingot"
+    }
+  },
+  "result": {
+    "item": "marionette:curtain_call",
+    "count": 1
+  }
+}

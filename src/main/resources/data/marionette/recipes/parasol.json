@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SSS",
+    "BIB",
+    " T "
+  ],
+  "key": {
+    "S": {
+      "item": "marionette:scarlet_thread"
+    },
+    "B": {
+      "item": "marionette:brass_ingot"
+    },
+    "I": {
+      "item": "marionette:scarlet_steel_ingot"
+    },
+    "T": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "marionette:parasol",
+    "count": 1
+  }
+}

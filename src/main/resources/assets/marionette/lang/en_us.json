@@ -1,0 +1,99 @@
+
+{
+  "item.marionette.needlepoint": "Needlepoint",
+  "item.marionette.threadweaver": "Threadweaver",
+  "item.marionette.puppeteers_cross": "Puppeteer's Cross",
+  "item.marionette.puppeteers_staff": "Puppeteer's Staff",
+  "item.marionette.curtain_call": "Curtain Call",
+  "item.marionette.brass_ingot": "Brass Ingot",
+  "item.marionette.scarlet_steel_ingot": "Scarlet Steel Ingot",
+  "item.marionette.scarlet_thread": "Scarlet Thread",
+  "item.marionette.blank_mask": "Blank Mask",
+  "item.marionette.split_mask": "Mask of Duality",
+  "item.marionette.comedy_mask": "Mask of Comedy",
+  "item.marionette.gaster_mask": "Gaster Mask",
+  "item.marionette.horror_mask": "Mask of Horror",
+  "item.marionette.silence_mask": "Mask of Silence",
+  "item.marionette.folly_mask": "Mask of Folly",
+  "item.marionette.marionette_mask": "Mask of the Marionette",
+  "item.marionette.weirder_mask": "Weirder Mask",
+  "item.marionette.puppeteers_cloak": "Puppeteer's Cloak",
+  "item.marionette.parasol": "Parasol",
+
+  "entity.marionette.thread": "Thread",
+  "entity.marionette.marionette": "Marionette",
+  "entity.marionette.understudy": "Understudy",
+
+  "block.marionette.brass_block": "Block of Brass",
+  "block.marionette.scarlet_steel_block": "Block of Scarlet Steel",
+
+  "itemgroup.marionette.combat": "Marionette: Combat",
+  "itemgroup.marionette.utility": "Marionette: Utility",
+  "itemgroup.marionette.material": "Marionette: Materials",
+  "itemgroup.marionette.equipment": "Marionette: Equipment",
+
+  "trinkets.slot.head.face": "Face",
+
+  "category.marionette": "Marionette",
+  "key.marionette.mask_ability": "Activate Mask Ability",
+
+  "ability.marionette.cooldown": "Ability recharging: %s seconds",
+
+  "ability.marionette.nameless": "The Nameless",
+  "ability.marionette.nameless.description": "Conceals the wearer's name tag.",
+  "ability.marionette.nameless.description2": "Conceals the wearer's identity in death messages.",
+
+  "ability.marionette.two_sides": "Two Sides of the Same Coin",
+  "ability.marionette.two_sides.description": "Switch between offensive and defensive stances.",
+  "ability.marionette.two_sides.description2": "Use the Mask Ability key to switch sides.",
+  "ability.marionette.two_sides.description3": "Cooldown: 10 seconds.",
+
+  "ability.marionette.split.white": "White Side",
+  "ability.marionette.split.white.damage": "-15% Attack Damage",
+  "ability.marionette.split.white.defense": "-20% Incoming Damage",
+
+  "ability.marionette.split.black": "Black Side",
+  "ability.marionette.split.black.damage": "+20% Attack Damage",
+  "ability.marionette.split.black.defense": "+15% Incoming Damage",
+
+  "ability.marionette.last_laugh": "The Last Laugh",
+  "ability.marionette.last_laugh.description": "Increases movement speed by 20%.",
+  "ability.marionette.last_laugh.description2": "Increases jump strength by 30%.",
+  "ability.marionette.last_laugh.description3": "Allows the wearer to step up full blocks.",
+
+  "ability.marionette.between_the_cracks": "Between the Cracks",
+  "ability.marionette.between_the_cracks.description": "Slip through reality, teleporting up to 5 blocks.",
+  "ability.marionette.between_the_cracks.description2": "Use the Mask Ability key to teleport.",
+  "ability.marionette.between_the_cracks.description3": "Cooldown: 20 seconds.",
+  "ability.marionette.between_the_cracks.blocked": "There is no room to slip through.",
+
+  "ability.marionette.stage_fright": "Stage Fright",
+  "ability.marionette.stage_fright.description": "Frightens hostile mobs within 4 blocks.",
+  "ability.marionette.stage_fright.description2": "Unleash a terrifying shriek using the Mask Ability key.",
+  "ability.marionette.stage_fright.description3": "Inflicts Darkness for 3 seconds on players within 8 blocks.",
+  "ability.marionette.stage_fright.description4": "Cooldown: 30 seconds.",
+
+  "ability.marionette.not_a_word": "Not a Word",
+  "ability.marionette.not_a_word.description": "Silences the wearer's footsteps.",
+  "ability.marionette.not_a_word.description2": "Reduces hostile mob detection range by 50%.",
+  "ability.marionette.not_a_word.description3": "Footsteps no longer emit vibrations.",
+
+  "ability.marionette.fools_flight": "Fool's Flight",
+  "ability.marionette.fools_flight.description": "Grants immunity to fall damage.",
+  "ability.marionette.fools_flight.description2": "Increases aerial movement control by 50%.",
+  "ability.marionette.fools_flight.description3": "Press jump again midair to perform a directional dash.",
+
+  "ability.marionette.master_of_strings": "Master of Strings",
+  "ability.marionette.master_of_strings.description": "Increases possessed creature movement speed by 25%.",
+
+  "ability.marionette.the_understudy": "The Understudy",
+  "ability.marionette.the_understudy.description": "Create an illusion of yourself using the Mask Ability key.",
+  "ability.marionette.the_understudy.description2": "Become invisible for 3 seconds or until you attack.",
+  "ability.marionette.the_understudy.description3": "The illusion disappears after 8 seconds or when struck.",
+  "ability.marionette.the_understudy.description4": "Cooldown: 45 seconds.",
+
+  "tooltip.marionette.cloak.hood": "Hood: ",
+  "tooltip.marionette.cloak.up": "Up",
+  "tooltip.marionette.cloak.down": "Down",
+  "tooltip.marionette.cloak.toggle": "Shift + Right Click to toggle hood."
+}

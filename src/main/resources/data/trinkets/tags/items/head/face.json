@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "marionette:blank_mask",
+    "marionette:split_mask",
+    "marionette:comedy_mask",
+    "marionette:gaster_mask",
+    "marionette:horror_mask",
+    "marionette:silence_mask",
+    "marionette:folly_mask",
+    "marionette:marionette_mask",
+    "marionette:weirder_mask"
+  ]
+}

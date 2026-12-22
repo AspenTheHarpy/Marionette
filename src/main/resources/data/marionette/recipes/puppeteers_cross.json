@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PTP",
+    "XEX",
+    "PTP"
+  ],
+  "key": {
+    "E": {
+      "item": "minecraft:ender_pearl"
+    },
+    "P": {
+      "item": "marionette:brass_ingot"
+    },
+    "T": {
+      "item": "marionette:scarlet_thread"
+    },
+    "X": {
+      "item": "marionette:scarlet_steel_ingot"
+    }
+  },
+  "result": {
+    "item": "marionette:puppeteers_cross",
+    "count": 1
+  }
+}

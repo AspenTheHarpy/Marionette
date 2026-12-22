@@ -1,0 +1,6 @@
+{
+  "parent": "marionette:item/porcelain_mask",
+  "textures": {
+    "mask": "marionette:item/blank_mask"
+  }
+}

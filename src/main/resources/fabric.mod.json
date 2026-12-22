@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "marionette",
+  "version": "${version}",
+  "name": "Marionette",
+  "description": "Marionette is a mod about Puppetry, this first version brings 5 new weapons/tools to Minecraft all focused around puppetry and stagework.",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/marionette/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "com.aspen.harpy.marionette.client.MarionetteDataGenerator"
+    ],
+    "client": [
+      "com.aspen.harpy.marionette.client.MarionetteClient"
+    ],
+    "main": [
+      "com.aspen.harpy.marionette.Marionette"
+    ]
+  },
+  "mixins": [
+    "marionette.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}

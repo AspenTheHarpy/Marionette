@@ -1,0 +1,137 @@
+plugins {
+    id 'fabric-loom' version '1.8.13'
+    id 'maven-publish'
+}
+
+version = project.mod_version
+group = project.maven_group
+
+base {
+    archivesName = project.archives_base_name
+}
+
+fabricApi {
+    configureDataGeneration()
+}
+
+loom {
+    runs {
+        client {
+            vmArg "-Ddevauth.enabled=true"
+        }
+    }
+}
+
+repositories {
+    mavenCentral()
+
+    maven {
+        name = "DevAuth"
+        url = "https://pkgs.dev.azure.com/djtheredstoner/DevAuth/_packaging/public/maven/v1"
+    }
+
+    maven {
+        name = "KosmX"
+        url = "https://maven.kosmx.dev/"
+    }
+
+    maven {
+        name = "TerraformersMC"
+        url = "https://maven.terraformersmc.com/releases/"
+    }
+
+    maven {
+        name = "Ladysnake"
+        url = "https://maven.ladysnake.org/releases"
+    }
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    mappings "net.fabricmc:yarn:${project.yarn_mappings}:v2"
+
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
+
+    // DevAuth
+    modRuntimeOnly "me.djtheredstoner:DevAuth-fabric:1.2.1"
+
+    // Arsenal
+    modRuntimeOnly files("libs/arsenal-0.1.0-1.20.1.jar")
+
+    // Ratatouille
+    modRuntimeOnly files("libs/ratatouille-1.0.9-1.20.1.jar")
+
+    // DataSync
+    modRuntimeOnly files("libs/datasync-minecraft-1.20.1-fabric-0.6.1.jar")
+
+    // Reach Entity Attributes
+    modImplementation files("libs/reach-entity-attributes-2.4.0.jar")
+
+    // PlayerAnimator
+    modImplementation "dev.kosmx.player-anim:player-animation-lib-fabric:1.0.2-rc1+1.20"
+
+    // Trinkets
+    modImplementation "dev.emi:trinkets:${project.trinkets_version}"
+
+    // Cardinal Components API
+    modImplementation "dev.onyxstudios.cardinal-components-api:cardinal-components-base:${project.cca_version}"
+    modImplementation "dev.onyxstudios.cardinal-components-api:cardinal-components-entity:${project.cca_version}"
+    modImplementation "dev.onyxstudios.cardinal-components-api:cardinal-components-item:${project.cca_version}"
+
+    // Enchancement
+    modRuntimeOnly files("libs/enchancement-1.20-26.jar")
+    modRuntimeOnly files("libs/tooltipfix-1.1.1-1.20.jar")
+    modRuntimeOnly files("libs/midnightlib-fabric-1.4.1.1.jar")
+    modRuntimeOnly files("libs/step-height-entity-attribute-25dabcdad7.jar")
+}
+
+processResources {
+    inputs.property "version", project.version
+    inputs.property "minecraft_version", project.minecraft_version
+    inputs.property "loader_version", project.loader_version
+
+    filteringCharset "UTF-8"
+
+    filesMatching("fabric.mod.json") {
+        expand "version": project.version,
+                "minecraft_version": project.minecraft_version,
+                "loader_version": project.loader_version
+    }
+}
+
+def targetJavaVersion = 17
+
+tasks.withType(JavaCompile).configureEach {
+    it.options.encoding = "UTF-8"
+    it.options.release.set(targetJavaVersion)
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(17)
+    }
+
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+
+    withSourcesJar()
+}
+
+jar {
+    from("LICENSE") {
+        rename { "${it}_${project.archives_base_name}" }
+    }
+}
+
+publishing {
+    publications {
+        create("mavenJava", MavenPublication) {
+            artifactId = project.archives_base_name
+            from components.java
+        }
+    }
+
+    repositories {
+    }
+}

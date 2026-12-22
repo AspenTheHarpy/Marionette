@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "marionette:blank_mask"
+    },
+    {
+      "item": "marionette:scarlet_thread"
+    },
+    {
+      "item": "marionette:scarlet_thread"
+    },
+    {
+      "item": "marionette:scarlet_steel_ingot"
+    },
+    {
+      "item": "marionette:scarlet_steel_ingot"
+    },
+    {
+      "item": "minecraft:netherite_scrap"
+    }
+  ],
+  "result": {
+    "item": "marionette:marionette_mask",
+    "count": 1
+  }
+}
